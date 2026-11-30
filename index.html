@@ -25,6 +25,11 @@
   .where{font-size:.88rem}
   a.open{margin-top:auto;align-self:flex-start;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:6px;min-height:44px;display:inline-flex;align-items:center}
   a.open:hover,a.open:focus-visible{background:#0f3526;outline:3px solid var(--gold);outline-offset:2px}
+  .update{background:#eef4f0;border-left:5px solid var(--green);padding:12px 16px;border-radius:6px;margin-bottom:24px}
+  .update ul{margin:.4rem 0 0;padding-left:1.2rem}
+  .flag{display:inline-block;align-self:flex-start;font-size:.78rem;padding:2px 10px;border-radius:999px;font-weight:700}
+  .flag.ok{background:#e8efe9;color:var(--green)}
+  .flag.new{background:#fff1c9;color:#5c4300}
   footer{color:var(--muted);font-size:.85rem;padding:0 0 32px}
 </style>
 </head>
@@ -37,42 +42,46 @@
 <main class="wrap">
   <div class="note"><strong>How to review:</strong> open each activity and try it as a student would. Then choose <em>Use it</em>, <em>Don't use it</em>, or <em>Request a change</em> under it, here or at the bottom of the activity, and add a note if you like. When you're done, select <strong>Copy my choices</strong> and paste them into an email to <a href="mailto:keith_pace@baylor.edu?subject=HPA%205340%20activity%20choices" target="_blank" rel="noopener" title="Opens a new email to keith_pace@baylor.edu">keith_pace@baylor.edu</a>. Your choices are saved in this browser as you go. These previews don't record anything about how you do in the activities.</div>
   <div id="frv-name"></div>
+  <div class="update"><strong>Updated November 30 from Dr. Wood's choices.</strong> The activities now follow the seven modules in the course map.
+    <ul><li><strong>To review:</strong> Module 3 Inside the Board Meeting (rewritten), Module 4 Whose Call Is It? (new), and Module 7 Read the Finance Report (new).</li>
+    <li><strong>Moved, content unchanged:</strong> The Wrong Vial is now Module 2, Spot the Legal Risk is now Module 5, and Surveyor at the Door is now Module 6.</li>
+    <li><strong>Removed:</strong> Run the Numbers and Supply Chain Strategy Planner.</li></ul></div>
   <div class="grid">
-    <article class="card"><span class="mod">Module 1</span><h2>Required or Chosen?</h2><span class="type">Drag-and-drop sort</span>
-      <p>Sorting 14 real agencies and requirements into compulsory vs. voluntary checks that students can tell licensure from accreditation before deemed status comes back in Module 7.</p>
+    <article class="card"><span class="mod">Module 1</span><h2>Required or Chosen?</h2><span class="type">Drag and Drop</span><span class="flag ok">Approved</span>
+      <p>Students sort 14 real agencies and requirements by whether a hospital must meet them to operate and be paid, or chooses to pursue them.</p>
       <p class="where">Outcome: Distinguish compulsory licensure, certification, and regulation from voluntary accreditation, and explain deemed status (Griffith &amp; White Ch. 1).</p>
       <a class="open" href="m01-required-or-chosen-sort.html">Open activity</a>
       <div data-frv-card="m01"></div></article>
-    <article class="card"><span class="mod">Module 2</span><h2>Run the Numbers</h2><span class="type">Dropdown worked case</span>
-      <p>A unit manager&#x27;s numbers walked through step by step makes the productivity formulas concrete before the Assessing Employee Productivity simulation.</p>
-      <p class="where">Outcome: Analyze and evaluate the operating process using productivity measures (single vs. multiple factor, labor hours per unit of service, benchmarking) (Ch. 3 &amp; 5; Productivity &amp; Performance Management deck).</p>
-      <a class="open" href="m02-run-the-numbers-dropdown.html">Open activity</a>
-      <div data-frv-card="m02"></div></article>
-    <article class="card"><span class="mod">Module 3</span><h2>Inside the Board Meeting</h2><span class="type">Drag-the-words cloze</span>
-      <p>A board-meeting narrative where students place the right role or process term (NIFO, privileging, peer review) targets the &#x27;micromanage or rubber stamp&#x27; confusion.</p>
-      <p class="where">Outcome: Recognize board vs. management duties and the medical staff functions, including credentialing and privileging (Ch. 4, 6–8).</p>
+    <article class="card"><span class="mod">Module 2</span><h2>The Wrong Vial</h2><span class="type">Branching Scenario</span><span class="flag ok">Approved · moved from Module 4</span>
+      <p>Students act as the manager after a medication error. They classify each nurse&#x27;s behavior (human error, at-risk, or reckless), choose to console, coach, or sanction, and route the event to reporting.</p>
+      <p class="where">Outcome: Analyze an adverse event or near miss with systems-thinking tools and a just culture framework.</p>
+      <a class="open" href="m02-wrong-vial-branching.html">Open activity</a>
+      <div data-frv-card="m02v2"></div></article>
+    <article class="card"><span class="mod">Module 3</span><h2>Inside the Board Meeting</h2><span class="type">Drag the Words</span><span class="flag new">Revised · please review</span>
+      <p>Students follow a hospital board meeting and place 13 terms into the sentences that describe them. Each sentence now describes exactly one term, the three leftover terms are near misses, and the second half covers strategy and marketing in place of the medical staff.</p>
+      <p class="where">Outcome: Describe the governing board&#x27;s core responsibilities, and apply strategic planning and marketing tools (environmental assessment, SWOT, stakeholder analysis, market research, segmentation).</p>
       <a class="open" href="m03-inside-the-board-meeting-cloze.html">Open activity</a>
-      <div data-frv-card="m03"></div></article>
-    <article class="card"><span class="mod">Module 4</span><h2>The Wrong Vial</h2><span class="type">Branching scenario</span>
-      <p>Uses the deck&#x27;s own wrong-vial case: the student, as manager, classifies each nurse&#x27;s behavior (human error, at-risk, reckless) and chooses console, coach, or sanction, then routes the event to reporting.</p>
-      <p class="where">Outcome: Apply a validated decision-making framework (the Just Culture decision tree) to errors and near misses, and connect it to incident reporting and RCA.</p>
-      <a class="open" href="m04-wrong-vial-branching.html">Open activity</a>
-      <div data-frv-card="m04"></div></article>
-    <article class="card"><span class="mod">Module 5</span><h2>Supply Chain Strategy Planner</h2><span class="type">Guided documentation tool</span>
-      <p>Mirrors the Strategic Planning class exercise as a structured planner (supply chain problem → stakeholders → SWOT → three SMART goals → scorecard measures) with a downloadable summary.</p>
-      <p class="where">Outcome: Develop and evaluate plans for changing the operating process within the organization and its supply chain (stakeholder analysis, SWOT, SMART goals, balanced scorecard).</p>
-      <a class="open" href="m05-supply-chain-strategy-planner.html">Open activity</a>
-      <div data-frv-card="m05"></div></article>
-    <article class="card"><span class="mod">Module 6</span><h2>Spot the Legal Risk</h2><span class="type">Mark the words</span>
+      <div data-frv-card="m03v2"></div></article>
+    <article class="card"><span class="mod">Module 4</span><h2>Whose Call Is It?</h2><span class="type">Drag and Drop</span><span class="flag new">New · please review</span>
+      <p>Students sort 16 responsibilities among four groups: the governing board, the organized medical staff, nursing, and clinical support services. Drafted from the Module 4 objectives in the course map.</p>
+      <p class="where">Outcome: Describe how the organized medical staff is structured and governed (credentialing, privileging, bylaws, peer review), and how nursing and clinical support services contribute to quality, safety, and throughput (Griffith &amp; White Ch. 5–8).</p>
+      <a class="open" href="m04-whose-call-is-it-sort.html">Open activity</a>
+      <div data-frv-card="m04v2"></div></article>
+    <article class="card"><span class="mod">Module 5</span><h2>Spot the Legal Risk</h2><span class="type">Mark the Words</span><span class="flag ok">Approved · moved from Module 6</span>
       <p>Students read a nurse-manager interview transcript and mark every question or remark that creates EEOC, FMLA, or at-will risk.</p>
-      <p class="where">Outcome: Understand the principles of healthcare HR: lawful recruitment and selection, employment law, and labor relations (Ch. 11).</p>
-      <a class="open" href="m06-spot-the-legal-risk-mark.html">Open activity</a>
-      <div data-frv-card="m06"></div></article>
-    <article class="card"><span class="mod">Module 7</span><h2>Surveyor at the Door</h2><span class="type">Dialog cards</span>
-      <p>Each card is a surveyor finding from a tracer (blocked egress, fire door failure, incomplete generator logs, medical gas storage, negative pressure failure, NPSG gaps); the back gives the standard and the leader&#x27;s fix.</p>
-      <p class="where">Outcome: Ensure compliance with accrediting and regulatory requirements for the environment of care and life safety (tracer methodology, NPSGs, NFPA 101; Ch. 12).</p>
-      <a class="open" href="m07-surveyor-at-the-door-cards.html">Open activity</a>
-      <div data-frv-card="m07"></div></article>
+      <p class="where">Outcome: Describe the strategic functions of human resources, including recruitment, selection, and employee relations (Griffith &amp; White Ch. 11).</p>
+      <a class="open" href="m05-spot-the-legal-risk-mark.html">Open activity</a>
+      <div data-frv-card="m05v2"></div></article>
+    <article class="card"><span class="mod">Module 6</span><h2>Surveyor at the Door</h2><span class="type">Dialog Cards</span><span class="flag ok">Approved · moved from Module 7</span>
+      <p>Students work through 10 findings a surveyor might make during a tracer, such as blocked exits and incomplete generator logs. The back of each card gives the standard at stake and the leader&#x27;s fix.</p>
+      <p class="where">Outcome: Explain the regulatory and accreditation requirements for the environment of care (The Joint Commission, CMS Conditions of Participation, life safety code; Griffith &amp; White Ch. 12).</p>
+      <a class="open" href="m06-surveyor-at-the-door-cards.html">Open activity</a>
+      <div data-frv-card="m06v2"></div></article>
+    <article class="card"><span class="mod">Module 7</span><h2>Read the Finance Report</h2><span class="type">Dialog Cards</span><span class="flag new">New · please review</span>
+      <p>Students read 12 lines from a monthly finance report covering financial metrics, budgets, payment models, and internal consulting. The back of each card explains what the line tells a manager and what to do about it. Drafted from the Module 7 objectives in the course map.</p>
+      <p class="where">Outcome: Interpret key financial metrics, explain operating, capital, and cash budgets, and analyze how payment models affect financial risk (Griffith &amp; White Ch. 13–14).</p>
+      <a class="open" href="m07-read-the-finance-report-cards.html">Open activity</a>
+      <div data-frv-card="m07v2"></div></article>
   </div>
 </main>
 <footer class="wrap">Preview site for faculty review · Baylor University Learning Design</footer>
